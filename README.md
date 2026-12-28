@@ -10,8 +10,8 @@ A short single-player action RPG for mobile and desktop. Join Felix Rios in a ra
 | Fire | Hold fire | Hold Space |
 | Interact | Context button | E |
 | Dodge | Dash button | Shift |
-| Heal | Medical kit | H |
-| Journal | Mission button | J |
+| Heal | Bottle | H |
+| Journal | Book button | J |
 
 The game uses WebGL 2. Download `index.html` for offline play.
 
